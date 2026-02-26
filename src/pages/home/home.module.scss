@@ -1,0 +1,292 @@
+// Cores
+$cor-primaria-vde: #00745a;
+$cor-primaria-vde-hover: #02634c;
+$cor-fundo-destaque: #e5e5e5;
+$cor-fundo-hover-claro: #dde9e6;
+$cor-branca: #ffffff;
+$cor-preta: #000000;
+$cor-borda-cinza: #cbcbcb;
+
+// Sombras e Transições
+$sombra-texto: 1px 4px 4px rgba(0, 0, 0, 0.25);
+$sombra-card-hover: rgba(54, 241, 126, 0.2);
+$transicao-padrao: all 0.3s ease;
+
+// Media Queries
+$mobile-break: 790px;
+$tablet-break: 1277px;
+
+main {
+  height: auto;
+
+  .container {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .box1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width: 100%;
+    max-width: 35rem;
+    min-height: 35em;
+
+    h1 {
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 700;
+      text-shadow: $sombra-texto;
+    }
+
+    p {
+      font-size: clamp(1.1rem, 2.5vw, 1.7rem);
+      font-weight: 400;
+    }
+
+    .boxsaude {
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+      font-size: 1rem;
+      background-color: $cor-fundo-destaque;
+      border-radius: 30px;
+      width: fit-content;
+      padding: 0.6rem 1.5rem;
+    }
+
+    /* BOTÕES */
+    .boxbtn {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      width: 100%;
+      height: auto;
+      max-width: 25rem;
+      gap: 1rem;
+
+      button {
+        align-items: center;
+        justify-content: center;
+        height: 3em;
+        width: 90%;
+        font-size: 1rem;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: $transicao-padrao;
+      }
+
+      .btnvde {
+        background-color: $cor-primaria-vde;
+        border: none;
+
+        &:hover {
+          background-color: $cor-primaria-vde-hover;
+        }
+
+        a {
+          text-decoration: none;
+          color: $cor-branca;
+        }
+      }
+
+      .btnbco {
+        background-color: $cor-branca;
+        color: $cor-primaria-vde;
+        border: solid 1.9px $cor-primaria-vde;
+        font-weight: 500;
+
+        &:hover {
+          background-color: $cor-fundo-hover-claro;
+        }
+      }
+    }
+  }
+}
+
+.boximg {
+  img {
+    max-width: 100%;
+    border-radius: 12px;
+  }
+}
+
+.missao {
+  background-color: $cor-primaria-vde;
+  color: $cor-branca;
+  padding: 4rem 12rem;
+  text-align: center;
+
+  h2 {
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  &_text {
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+  }
+
+  &_cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  &_card {
+    width: 100%;
+    max-width: 28rem;
+    min-height: 15em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+    border: solid 1px $cor-branca;
+    border-radius: 12px;
+    transition: $transicao-padrao;
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 25px $sombra-card-hover;
+    }
+  }
+}
+
+/* SEÇÃO IMPACTO */
+.impacto {
+  color: $cor-preta;
+  padding: 4rem 12rem;
+  text-align: center;
+
+  h2 {
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  &_text {
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+  }
+
+  &_cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  &_card {
+    width: 100%;
+    max-width: 21rem;
+    min-height: 13em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 12px;
+    border: solid 1px $cor-preta;
+    transition: $transicao-padrao;
+
+    &:hover {
+      transform: translateY(-6px);
+      border-color: $cor-primaria-vde;
+      box-shadow: 0 12px 25px $sombra-card-hover;
+    }
+
+    h3 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      color: $cor-primaria-vde;
+    }
+
+    p {
+      font-size: 1.1rem;
+      font-weight: 500;
+    }
+  }
+}
+
+/*  RESPONSIVIDADE  */
+@media (max-width: $mobile-break) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .box1 {
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  .boxsaude {
+    margin: 0 auto;
+  }
+
+  .boxbtn {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding-left: 2.2rem;
+  }
+
+  .boximg {
+    display: none;
+  }
+
+  .missao,
+  .impacto {
+    padding: 3rem 1.5rem;
+  }
+}
+
+@media (max-width: $tablet-break) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .box1 {
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  .boxsaude {
+    margin: 0 auto;
+  }
+
+  .boxbtn {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 0 auto;
+    gap: 0.8rem;
+  }
+
+  .boximg {
+    width: 39vw;
+    padding-bottom: 1rem;
+  }
+
+  .missao,
+  .impacto {
+    padding: 3rem 1.5rem;
+  }
+}

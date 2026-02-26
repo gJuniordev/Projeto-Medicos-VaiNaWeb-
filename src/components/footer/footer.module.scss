@@ -1,0 +1,153 @@
+// Cores do Rodapé
+$cor-fundo-footer: #0b0b0b;
+$cor-texto-footer: #ffffff;
+$cor-borda-footer: #ffffff;
+
+// Tipografia
+$fonte-tamanho-padrao: 0.9rem;
+$fonte-tamanho-titulo: 1rem;
+
+// Breakpoints
+$mobile-break: 790px;
+
+footer {
+  background-color: $cor-fundo-footer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: $cor-fundo-footer;
+  color: $cor-texto-footer;
+  padding: 4rem 12rem;
+  width: 100%;
+
+  /* BLOCO LOGO */
+  .boxlogo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 13vh;
+    width: 16rem;
+
+    p {
+      font-size: $fonte-tamanho-padrao;
+      font-weight: 400;
+    }
+
+    .boxlogotext {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+
+      a {
+        text-decoration: none;
+        color: $cor-texto-footer;
+      }
+    }
+  }
+}
+
+/* CONTATO */
+.contat {
+  display: flex;
+  flex-direction: column;
+  height: 10em;
+  justify-content: space-evenly;
+
+  h2 {
+    font-size: $fonte-tamanho-titulo;
+  }
+
+  .divcontat {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    p {
+      font-size: $fonte-tamanho-padrao;
+      font-weight: 400;
+    }
+  }
+}
+
+/* REDES SOCIAIS */
+.redeSocial {
+  display: flex;
+  flex-direction: column;
+  height: 10em;
+  justify-content: space-evenly;
+
+  h2 {
+    font-size: $fonte-tamanho-titulo;
+  }
+
+  p {
+    font-size: $fonte-tamanho-padrao;
+    font-weight: 400;
+  }
+}
+
+/* DIREITOS AUTORAIS */
+.direitos {
+  border-top: 1px solid $cor-borda-footer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70rem;
+  height: 5rem;
+
+  p {
+    color: $cor-texto-footer;
+  }
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: $mobile-break) {
+  footer {
+    align-items: stretch;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 3rem 1.5rem;
+    gap: 2.5rem;
+  }
+
+  .boxlogo {
+    width: 100%;
+    height: auto;
+    gap: 1rem;
+  }
+
+  .contat {
+    width: 100%;
+    height: auto;
+    gap: 0.8rem;
+  }
+
+  .redeSocial {
+    width: 100%;
+    height: auto;
+    gap: 0.6rem;
+  }
+
+  .direitos {
+    width: 100%;
+    height: auto;
+    padding: 1.5rem 1rem;
+    text-align: center;
+
+    p {
+      font-size: 0.8rem;
+      line-height: 1.4;
+    }
+  }
+}
