@@ -9,6 +9,9 @@
 </p>
 
 > **Desafio Front-end:** Desenvolvimento de uma aplicação moderna e acolhedora para apresentar informações, serviços e especialidades relacionadas à saúde geral e bucal.
+---
+
+**Deploy:** https://projeto-medicos.vercel.app/
 
 ---
 
