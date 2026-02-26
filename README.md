@@ -62,7 +62,7 @@ src/
 Siga os passos abaixo para configurar o ambiente localmente:
 Acesse a pasta do projeto:
 ```bash
-cd aula06-react
+cd Projeto-Medicos-VaiNaWeb-
 ```
 
 Instale as dependências (incluindo as bibliotecas necessárias):
